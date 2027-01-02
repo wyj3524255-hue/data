@@ -1,5 +1,5 @@
 {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "tga_weekly_change_billion": -0.94,
     "fed_liquidity_weekly_change_billion": -28.15,
     "fed_debt_weekly_change_billion": 10.83,
@@ -25,7 +25,7 @@
     "dgs10_rate_percent": 5.06,
     "vix": 16.82,
     "vix_date": "2026-12-30",
-    "fear_greed": 40.77,
+    "fear_greed": 40.69,
     "fear_greed_rating": "fear",
-    "fear_greed_date": "2026-12-31"
+    "fear_greed_date": "2027-01-01"
 }
